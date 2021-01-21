@@ -52,7 +52,7 @@ vscodeとAnacondaを用いた開発を行う際の設定方法を以下に記す
 	"tasks": [{
 		"label": "build",
 		"type": "shell",
-		"command": "C:/Users/Sora Yamaguchi/Anaconda3/envs/solt/python.exe",
+		"command": "C:/Users/${ユーザ名}/Anaconda3/envs/${仮想環境名}/python.exe",
 		"args": [
 			"${file}"
 		],
